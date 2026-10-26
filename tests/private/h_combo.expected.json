@@ -1,0 +1,107 @@
+{
+  "format_version": 1,
+  "objective": {
+    "max_regret": 26,
+    "weighted_cost": 364
+  },
+  "policy": [
+    {
+      "action": "A00",
+      "record": "x=0|m=-|d=-|p=-|r=OPEN|b=1",
+      "scenarios": [
+        "w0",
+        "w1",
+        "w6"
+      ],
+      "stage": 0
+    },
+    {
+      "action": "A02",
+      "record": "x=1|m=-|d=-|p=-|r=OPEN|b=1",
+      "scenarios": [
+        "w2",
+        "w3",
+        "w7"
+      ],
+      "stage": 0
+    },
+    {
+      "action": "A02",
+      "record": "x=2|m=-|d=-|p=-|r=OPEN|b=1",
+      "scenarios": [
+        "w4",
+        "w5"
+      ],
+      "stage": 0
+    },
+    {
+      "action": "A10",
+      "record": "x=0|m=-|d=-|p=-|r=R01|b=1",
+      "scenarios": [
+        "w0"
+      ],
+      "stage": 1
+    },
+    {
+      "action": "A12",
+      "record": "x=0|m=-|d=-|p=-|r=R02|b=1",
+      "scenarios": [
+        "w2",
+        "w4",
+        "w7"
+      ],
+      "stage": 1
+    },
+    {
+      "action": "A10",
+      "record": "x=1|m=-|d=-|p=-|r=R01|b=1",
+      "scenarios": [
+        "w1",
+        "w6"
+      ],
+      "stage": 1
+    },
+    {
+      "action": "A12",
+      "record": "x=1|m=-|d=-|p=-|r=R02|b=1",
+      "scenarios": [
+        "w3",
+        "w5"
+      ],
+      "stage": 1
+    },
+    {
+      "action": "A21",
+      "record": "x=1|m=-|d=-|p=-|r=R01|b=1",
+      "scenarios": [
+        "w0",
+        "w1",
+        "w6"
+      ],
+      "stage": 2
+    },
+    {
+      "action": "A22",
+      "record": "x=1|m=-|d=-|p=-|r=R02|b=1",
+      "scenarios": [
+        "w2",
+        "w3",
+        "w4",
+        "w5",
+        "w7"
+      ],
+      "stage": 2
+    }
+  ],
+  "policy_sha256": "127d2c88ed2d942dbe792d01d5b4a57673e623ebe439f2432e84cad321822543",
+  "scenario_costs": [
+    19,
+    25,
+    27,
+    26,
+    27,
+    27,
+    19,
+    26
+  ]
+}

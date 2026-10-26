@@ -1,0 +1,107 @@
+{
+  "h_audit": {
+    "first_legal_profile_baseline": {
+      "max_regret": 38,
+      "weighted_cost": 170
+    },
+    "last_legal_profile_baseline": {
+      "max_regret": 62,
+      "weighted_cost": 370
+    },
+    "optimal": {
+      "max_regret": 5,
+      "weighted_cost": 26
+    },
+    "optimal_beats_or_ties_each_lexicographically": true
+  },
+  "h_combo": {
+    "first_legal_profile_baseline": {
+      "max_regret": 31,
+      "weighted_cost": 426
+    },
+    "last_legal_profile_baseline": {
+      "max_regret": 28,
+      "weighted_cost": 351
+    },
+    "optimal": {
+      "max_regret": 26,
+      "weighted_cost": 364
+    },
+    "optimal_beats_or_ties_each_lexicographically": true
+  },
+  "h_nonseparable": {
+    "first_legal_profile_baseline": {
+      "max_regret": 10,
+      "weighted_cost": 20
+    },
+    "last_legal_profile_baseline": {
+      "max_regret": 80,
+      "weighted_cost": 160
+    },
+    "optimal": {
+      "max_regret": 10,
+      "weighted_cost": 20
+    },
+    "optimal_beats_or_ties_each_lexicographically": true
+  },
+  "h_playbook": {
+    "first_legal_profile_baseline": {
+      "max_regret": 30,
+      "weighted_cost": 180
+    },
+    "last_legal_profile_baseline": {
+      "max_regret": 30,
+      "weighted_cost": 180
+    },
+    "optimal": {
+      "max_regret": 30,
+      "weighted_cost": 90
+    },
+    "optimal_beats_or_ties_each_lexicographically": true
+  },
+  "h_recombine": {
+    "first_legal_profile_baseline": {
+      "max_regret": 21,
+      "weighted_cost": 43
+    },
+    "last_legal_profile_baseline": {
+      "max_regret": 75,
+      "weighted_cost": 300
+    },
+    "optimal": {
+      "max_regret": 21,
+      "weighted_cost": 43
+    },
+    "optimal_beats_or_ties_each_lexicographically": true
+  },
+  "h_reservation": {
+    "first_legal_profile_baseline": {
+      "max_regret": 25,
+      "weighted_cost": 150
+    },
+    "last_legal_profile_baseline": {
+      "max_regret": 25,
+      "weighted_cost": 150
+    },
+    "optimal": {
+      "max_regret": 25,
+      "weighted_cost": 75
+    },
+    "optimal_beats_or_ties_each_lexicographically": true
+  },
+  "public": {
+    "first_legal_profile_baseline": {
+      "max_regret": 16,
+      "weighted_cost": 52
+    },
+    "last_legal_profile_baseline": {
+      "max_regret": 26,
+      "weighted_cost": 103
+    },
+    "optimal": {
+      "max_regret": 7,
+      "weighted_cost": 27
+    },
+    "optimal_beats_or_ties_each_lexicographically": true
+  }
+}

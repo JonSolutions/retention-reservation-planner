@@ -1,0 +1,84 @@
+{
+  "format_version": 1,
+  "objective": {
+    "max_regret": 5,
+    "weighted_cost": 26
+  },
+  "policy": [
+    {
+      "action": "A03",
+      "record": "x=0|m=-|d=-|p=-|r=OPEN|b=1",
+      "scenarios": [
+        "w0",
+        "w1"
+      ],
+      "stage": 0
+    },
+    {
+      "action": "A03",
+      "record": "x=1|m=-|d=-|p=-|r=OPEN|b=1",
+      "scenarios": [
+        "w2",
+        "w3"
+      ],
+      "stage": 0
+    },
+    {
+      "action": "A10",
+      "record": "x=0|m=1|d=-|p=Q1:P1|r=R01|b=0",
+      "scenarios": [
+        "w2"
+      ],
+      "stage": 1
+    },
+    {
+      "action": "A10",
+      "record": "x=0|m=2|d=-|p=Q1:P1|r=R01|b=0",
+      "scenarios": [
+        "w0"
+      ],
+      "stage": 1
+    },
+    {
+      "action": "A11",
+      "record": "x=1|m=1|d=-|p=Q1:P1|r=R01|b=0",
+      "scenarios": [
+        "w3"
+      ],
+      "stage": 1
+    },
+    {
+      "action": "A11",
+      "record": "x=1|m=2|d=-|p=Q1:P1|r=R01|b=0",
+      "scenarios": [
+        "w1"
+      ],
+      "stage": 1
+    },
+    {
+      "action": "A20",
+      "record": "x=1|m=-|d=Q1:0|p=-|r=R01|b=0",
+      "scenarios": [
+        "w0",
+        "w2"
+      ],
+      "stage": 2
+    },
+    {
+      "action": "A21",
+      "record": "x=1|m=0|d=Q1:1|p=-|r=R12|b=0",
+      "scenarios": [
+        "w1",
+        "w3"
+      ],
+      "stage": 2
+    }
+  ],
+  "policy_sha256": "9df7fa3463bffd7b2199ddf870c179bb1dd4a510073bc83debbec6c013a57182",
+  "scenario_costs": [
+    3,
+    5,
+    3,
+    5
+  ]
+}

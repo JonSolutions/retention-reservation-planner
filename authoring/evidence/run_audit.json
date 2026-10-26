@@ -1,0 +1,80 @@
+{
+  "candidate_limits": {
+    "address_space_bytes": 2147483648,
+    "cpu_seconds_per_case": 14,
+    "file_descriptors": 64,
+    "network": "disabled by verifier container",
+    "output_bytes": 8388608,
+    "private_tests_mode": "0700 root-only",
+    "processes": 8,
+    "timeout_cleanup": "new process group plus kill of any non-zombie uid-65532 survivors",
+    "uid": 65532,
+    "verifier_log_mode": "0755 root-owned"
+  },
+  "final_verifier": {
+    "hidden_cases": 6,
+    "no_change": {
+      "pytest": "6 failed",
+      "reward": 0,
+      "wall_seconds": 12.816
+    },
+    "oracle_runs": [
+      {
+        "pytest": "6 passed",
+        "reward": 1,
+        "wall_seconds": 13.03
+      },
+      {
+        "pytest": "6 passed",
+        "reward": 1,
+        "wall_seconds": 13.017
+      },
+      {
+        "pytest": "6 passed",
+        "reward": 1,
+        "wall_seconds": 12.896
+      }
+    ],
+    "public_check": "passed"
+  },
+  "isolation_adversary": "authoring/evidence/isolation_adversary.json",
+  "semantic_candidates": {
+    "forget_audit_sample_plan": {
+      "failures": [
+        "h_audit"
+      ],
+      "reward": 0
+    },
+    "ignore_playbook": {
+      "failures": [
+        "h_playbook",
+        "h_combo"
+      ],
+      "reward": 0
+    },
+    "ignore_reservation": {
+      "combined_case": "CPU limit exceeded",
+      "failures": [
+        "h_reservation",
+        "h_audit",
+        "h_playbook",
+        "h_combo"
+      ],
+      "reward": 0
+    },
+    "perfect_recall": {
+      "failures": [
+        "h_recombine",
+        "h_audit",
+        "h_combo"
+      ],
+      "reward": 0
+    },
+    "single_local_continuation": {
+      "failures": [
+        "h_nonseparable"
+      ],
+      "reward": 0
+    }
+  }
+}

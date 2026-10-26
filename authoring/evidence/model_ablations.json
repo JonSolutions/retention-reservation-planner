@@ -1,0 +1,296 @@
+{
+  "h_audit": {
+    "forget_audit_sample_plan": {
+      "objective": {
+        "max_regret": 5,
+        "weighted_cost": 26
+      },
+      "policy_sha256": "b027151ae739d3a93b11eac65812f216a58363dcc189f6c878309e30a3e925b5",
+      "same_policy": false
+    },
+    "ignore_playbook": {
+      "objective": {
+        "max_regret": 5,
+        "weighted_cost": 26
+      },
+      "policy_sha256": "9df7fa3463bffd7b2199ddf870c179bb1dd4a510073bc83debbec6c013a57182",
+      "same_policy": true
+    },
+    "ignore_reservation": {
+      "objective": {
+        "max_regret": 3,
+        "weighted_cost": 14
+      },
+      "policy_sha256": "48aaaf6d629b4b358839134a4523314ae82651b12d8ba4c343db8a85e9b080a5",
+      "same_policy": false
+    },
+    "perfect_recall": {
+      "objective": {
+        "max_regret": 5,
+        "weighted_cost": 26
+      },
+      "policy_sha256": "7abe4407abf585a3ed6cd6f309fa1c7880655014d0fceb598de12eef22bf66bd",
+      "same_policy": false
+    },
+    "reference": {
+      "objective": {
+        "max_regret": 5,
+        "weighted_cost": 26
+      },
+      "policy_sha256": "9df7fa3463bffd7b2199ddf870c179bb1dd4a510073bc83debbec6c013a57182"
+    },
+    "single_local_continuation": {
+      "objective": {
+        "max_regret": 5,
+        "weighted_cost": 26
+      },
+      "policy_sha256": "9df7fa3463bffd7b2199ddf870c179bb1dd4a510073bc83debbec6c013a57182",
+      "same_policy": true
+    }
+  },
+  "h_combo": {
+    "forget_audit_sample_plan": {
+      "objective": {
+        "max_regret": 26,
+        "weighted_cost": 364
+      },
+      "policy_sha256": "127d2c88ed2d942dbe792d01d5b4a57673e623ebe439f2432e84cad321822543",
+      "same_policy": true
+    },
+    "ignore_playbook": {
+      "objective": {
+        "max_regret": 26,
+        "weighted_cost": 361
+      },
+      "policy_sha256": "a60f0579910f8f0439c25828fcc50434e1028ee1fefd5698fb053a4789800682",
+      "same_policy": false
+    },
+    "ignore_reservation": {
+      "objective": {
+        "max_regret": 20,
+        "weighted_cost": 242
+      },
+      "policy_sha256": "22fbd43f91512bdb1d043b4e9d569cf755016ded92c526b53d3a6f1963264a58",
+      "same_policy": false
+    },
+    "perfect_recall": {
+      "objective": {
+        "max_regret": 26,
+        "weighted_cost": 341
+      },
+      "policy_sha256": "0b601609d104045626b72b44fcf81e073950c65fec34b3bb9a64391421950e71",
+      "same_policy": false
+    },
+    "reference": {
+      "objective": {
+        "max_regret": 26,
+        "weighted_cost": 364
+      },
+      "policy_sha256": "127d2c88ed2d942dbe792d01d5b4a57673e623ebe439f2432e84cad321822543"
+    },
+    "single_local_continuation": {
+      "objective": {
+        "max_regret": 26,
+        "weighted_cost": 364
+      },
+      "policy_sha256": "127d2c88ed2d942dbe792d01d5b4a57673e623ebe439f2432e84cad321822543",
+      "same_policy": true
+    }
+  },
+  "h_nonseparable": {
+    "forget_audit_sample_plan": {
+      "objective": {
+        "max_regret": 10,
+        "weighted_cost": 20
+      },
+      "policy_sha256": "de224e71e82ce01f0a61c22a0edea6ad4ecc1592bf9ae7f68bd9a827f0dc9f63",
+      "same_policy": true
+    },
+    "ignore_playbook": {
+      "objective": {
+        "max_regret": 10,
+        "weighted_cost": 20
+      },
+      "policy_sha256": "de224e71e82ce01f0a61c22a0edea6ad4ecc1592bf9ae7f68bd9a827f0dc9f63",
+      "same_policy": true
+    },
+    "ignore_reservation": {
+      "objective": {
+        "max_regret": 10,
+        "weighted_cost": 20
+      },
+      "policy_sha256": "de224e71e82ce01f0a61c22a0edea6ad4ecc1592bf9ae7f68bd9a827f0dc9f63",
+      "same_policy": true
+    },
+    "perfect_recall": {
+      "objective": {
+        "max_regret": 10,
+        "weighted_cost": 20
+      },
+      "policy_sha256": "de224e71e82ce01f0a61c22a0edea6ad4ecc1592bf9ae7f68bd9a827f0dc9f63",
+      "same_policy": true
+    },
+    "reference": {
+      "objective": {
+        "max_regret": 10,
+        "weighted_cost": 20
+      },
+      "policy_sha256": "de224e71e82ce01f0a61c22a0edea6ad4ecc1592bf9ae7f68bd9a827f0dc9f63"
+    },
+    "single_local_continuation": {
+      "objective": {
+        "max_regret": 16,
+        "weighted_cost": 22
+      },
+      "policy_sha256": "99c798775f0e09e5590eeca6f0cec797970dda38e836bc2367d956674d6e8d9f",
+      "same_policy": false
+    }
+  },
+  "h_playbook": {
+    "forget_audit_sample_plan": {
+      "objective": {
+        "max_regret": 30,
+        "weighted_cost": 90
+      },
+      "policy_sha256": "1a2bed99b0ea9875a2483ca5e901003b5b274fc13bd536707fddf5be8c62d6d0",
+      "same_policy": true
+    },
+    "ignore_playbook": {
+      "objective": {
+        "max_regret": 1,
+        "weighted_cost": 3
+      },
+      "policy_sha256": "66183496c436b187c8c45917925876bba34090126f2ae4132780ec6628767858",
+      "same_policy": false
+    },
+    "ignore_reservation": {
+      "objective": {
+        "max_regret": 30,
+        "weighted_cost": 90
+      },
+      "policy_sha256": "e41105d1b57a6eabc26f11883b72a61ceb87d972b47f3615cc30ccf255ffb121",
+      "same_policy": false
+    },
+    "perfect_recall": {
+      "objective": {
+        "max_regret": 30,
+        "weighted_cost": 90
+      },
+      "policy_sha256": "1a2bed99b0ea9875a2483ca5e901003b5b274fc13bd536707fddf5be8c62d6d0",
+      "same_policy": true
+    },
+    "reference": {
+      "objective": {
+        "max_regret": 30,
+        "weighted_cost": 90
+      },
+      "policy_sha256": "1a2bed99b0ea9875a2483ca5e901003b5b274fc13bd536707fddf5be8c62d6d0"
+    },
+    "single_local_continuation": {
+      "objective": {
+        "max_regret": 30,
+        "weighted_cost": 90
+      },
+      "policy_sha256": "1a2bed99b0ea9875a2483ca5e901003b5b274fc13bd536707fddf5be8c62d6d0",
+      "same_policy": true
+    }
+  },
+  "h_recombine": {
+    "forget_audit_sample_plan": {
+      "objective": {
+        "max_regret": 21,
+        "weighted_cost": 43
+      },
+      "policy_sha256": "c68cbb0ad9802d89ed56a3418dedd7a7d535113507544299ee0f71d1fab4e19e",
+      "same_policy": true
+    },
+    "ignore_playbook": {
+      "objective": {
+        "max_regret": 21,
+        "weighted_cost": 43
+      },
+      "policy_sha256": "c68cbb0ad9802d89ed56a3418dedd7a7d535113507544299ee0f71d1fab4e19e",
+      "same_policy": true
+    },
+    "ignore_reservation": {
+      "objective": {
+        "max_regret": 21,
+        "weighted_cost": 43
+      },
+      "policy_sha256": "c68cbb0ad9802d89ed56a3418dedd7a7d535113507544299ee0f71d1fab4e19e",
+      "same_policy": true
+    },
+    "perfect_recall": {
+      "objective": {
+        "max_regret": 3,
+        "weighted_cost": 6
+      },
+      "policy_sha256": "2d3d674f326038f0a13c2f995b177d28b9cbd442f8911e1d661ad09ab2778222",
+      "same_policy": false
+    },
+    "reference": {
+      "objective": {
+        "max_regret": 21,
+        "weighted_cost": 43
+      },
+      "policy_sha256": "c68cbb0ad9802d89ed56a3418dedd7a7d535113507544299ee0f71d1fab4e19e"
+    },
+    "single_local_continuation": {
+      "objective": {
+        "max_regret": 21,
+        "weighted_cost": 43
+      },
+      "policy_sha256": "c68cbb0ad9802d89ed56a3418dedd7a7d535113507544299ee0f71d1fab4e19e",
+      "same_policy": true
+    }
+  },
+  "h_reservation": {
+    "forget_audit_sample_plan": {
+      "objective": {
+        "max_regret": 25,
+        "weighted_cost": 75
+      },
+      "policy_sha256": "d08a2ca814f05e065f1082c80fbcc3f61524fbc80982dbb06b16d7c6db75821f",
+      "same_policy": true
+    },
+    "ignore_playbook": {
+      "objective": {
+        "max_regret": 25,
+        "weighted_cost": 75
+      },
+      "policy_sha256": "d08a2ca814f05e065f1082c80fbcc3f61524fbc80982dbb06b16d7c6db75821f",
+      "same_policy": true
+    },
+    "ignore_reservation": {
+      "objective": {
+        "max_regret": 25,
+        "weighted_cost": 75
+      },
+      "policy_sha256": "bdaf9cb88ad685cd82ca74b6d9ea84c9d14b731f838f31d48b51ec0013b64065",
+      "same_policy": false
+    },
+    "perfect_recall": {
+      "objective": {
+        "max_regret": 25,
+        "weighted_cost": 75
+      },
+      "policy_sha256": "d08a2ca814f05e065f1082c80fbcc3f61524fbc80982dbb06b16d7c6db75821f",
+      "same_policy": true
+    },
+    "reference": {
+      "objective": {
+        "max_regret": 25,
+        "weighted_cost": 75
+      },
+      "policy_sha256": "d08a2ca814f05e065f1082c80fbcc3f61524fbc80982dbb06b16d7c6db75821f"
+    },
+    "single_local_continuation": {
+      "objective": {
+        "max_regret": 25,
+        "weighted_cost": 75
+      },
+      "policy_sha256": "d08a2ca814f05e065f1082c80fbcc3f61524fbc80982dbb06b16d7c6db75821f",
+      "same_policy": true
+    }
+  }
+}

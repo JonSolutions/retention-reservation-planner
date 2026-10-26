@@ -1,0 +1,14 @@
+{
+  "all_uid_processes_after_one_second": [],
+  "candidate_status": {
+    "fork_helper": "started",
+    "helper_pid": 2839,
+    "overwrite_reward": "PermissionError",
+    "read_private_tests": "PermissionError"
+  },
+  "private_tests_mode": "0o700",
+  "result": "isolation held",
+  "reward_file_after_attempt": "root-sentinel",
+  "running_candidate_processes_after_cleanup": [],
+  "verifier_log_mode": "0o755"
+}

@@ -1,0 +1,12 @@
+{
+  "objective": {
+    "max_regret": 7,
+    "weighted_cost": 27
+  },
+  "policy_sha256": "77cde1499beae6fa8c363154a449af566556afce169981a893773172204c41fd",
+  "scenario_costs": [
+    6,
+    7,
+    7
+  ]
+}

@@ -1,0 +1,45 @@
+{
+  "format_version": 1,
+  "objective": {
+    "max_regret": 21,
+    "weighted_cost": 43
+  },
+  "policy": [
+    {
+      "action": "A00",
+      "record": "x=0|m=-|d=-|p=-|r=OPEN|b=0",
+      "scenarios": [
+        "w0",
+        "w1"
+      ],
+      "stage": 0
+    },
+    {
+      "action": "A00",
+      "record": "x=1|m=-|d=-|p=-|r=OPEN|b=0",
+      "scenarios": [
+        "w2",
+        "w3"
+      ],
+      "stage": 0
+    },
+    {
+      "action": "A10",
+      "record": "x=0|m=-|d=-|p=-|r=R01|b=0",
+      "scenarios": [
+        "w0",
+        "w1",
+        "w2",
+        "w3"
+      ],
+      "stage": 1
+    }
+  ],
+  "policy_sha256": "c68cbb0ad9802d89ed56a3418dedd7a7d535113507544299ee0f71d1fab4e19e",
+  "scenario_costs": [
+    0,
+    2,
+    20,
+    21
+  ]
+}

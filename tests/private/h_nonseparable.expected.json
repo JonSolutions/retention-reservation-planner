@@ -1,0 +1,32 @@
+{
+  "format_version": 1,
+  "objective": {
+    "max_regret": 10,
+    "weighted_cost": 20
+  },
+  "policy": [
+    {
+      "action": "A00",
+      "record": "x=0|m=-|d=-|p=-|r=OPEN|b=0",
+      "scenarios": [
+        "w0",
+        "w1"
+      ],
+      "stage": 0
+    },
+    {
+      "action": "A10",
+      "record": "x=0|m=-|d=-|p=-|r=R01|b=0",
+      "scenarios": [
+        "w0",
+        "w1"
+      ],
+      "stage": 1
+    }
+  ],
+  "policy_sha256": "de224e71e82ce01f0a61c22a0edea6ad4ecc1592bf9ae7f68bd9a827f0dc9f63",
+  "scenario_costs": [
+    10,
+    10
+  ]
+}

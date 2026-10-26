@@ -1,0 +1,154 @@
+{
+  "h_audit": {
+    "exact_match": true,
+    "objective": {
+      "max_regret": 5,
+      "weighted_cost": 26
+    },
+    "policy_nodes": 8,
+    "policy_sha256": "9df7fa3463bffd7b2199ddf870c179bb1dd4a510073bc83debbec6c013a57182",
+    "scenario_costs": [
+      3,
+      5,
+      3,
+      5
+    ],
+    "solver_stats": {
+      "max_pareto": 5,
+      "merge_states": 190,
+      "profiles": 2057,
+      "states": 203
+    }
+  },
+  "h_combo": {
+    "exact_match": true,
+    "objective": {
+      "max_regret": 26,
+      "weighted_cost": 364
+    },
+    "policy_nodes": 9,
+    "policy_sha256": "127d2c88ed2d942dbe792d01d5b4a57673e623ebe439f2432e84cad321822543",
+    "scenario_costs": [
+      19,
+      25,
+      27,
+      26,
+      27,
+      27,
+      19,
+      26
+    ],
+    "solver_stats": {
+      "max_pareto": 80,
+      "merge_states": 1261,
+      "profiles": 29741,
+      "states": 927
+    }
+  },
+  "h_nonseparable": {
+    "exact_match": true,
+    "objective": {
+      "max_regret": 10,
+      "weighted_cost": 20
+    },
+    "policy_nodes": 2,
+    "policy_sha256": "de224e71e82ce01f0a61c22a0edea6ad4ecc1592bf9ae7f68bd9a827f0dc9f63",
+    "scenario_costs": [
+      10,
+      10
+    ],
+    "solver_stats": {
+      "max_pareto": 2,
+      "merge_states": 3,
+      "profiles": 9,
+      "states": 4
+    }
+  },
+  "h_playbook": {
+    "exact_match": true,
+    "objective": {
+      "max_regret": 30,
+      "weighted_cost": 90
+    },
+    "policy_nodes": 6,
+    "policy_sha256": "1a2bed99b0ea9875a2483ca5e901003b5b274fc13bd536707fddf5be8c62d6d0",
+    "scenario_costs": [
+      0,
+      30,
+      0,
+      0,
+      30,
+      0
+    ],
+    "solver_stats": {
+      "max_pareto": 3,
+      "merge_states": 27,
+      "profiles": 243,
+      "states": 28
+    }
+  },
+  "h_recombine": {
+    "exact_match": true,
+    "objective": {
+      "max_regret": 21,
+      "weighted_cost": 43
+    },
+    "policy_nodes": 3,
+    "policy_sha256": "c68cbb0ad9802d89ed56a3418dedd7a7d535113507544299ee0f71d1fab4e19e",
+    "scenario_costs": [
+      0,
+      2,
+      20,
+      21
+    ],
+    "solver_stats": {
+      "max_pareto": 2,
+      "merge_states": 9,
+      "profiles": 41,
+      "states": 10
+    }
+  },
+  "h_reservation": {
+    "exact_match": true,
+    "objective": {
+      "max_regret": 25,
+      "weighted_cost": 75
+    },
+    "policy_nodes": 4,
+    "policy_sha256": "d08a2ca814f05e065f1082c80fbcc3f61524fbc80982dbb06b16d7c6db75821f",
+    "scenario_costs": [
+      0,
+      0,
+      25,
+      25,
+      0,
+      0
+    ],
+    "solver_stats": {
+      "max_pareto": 3,
+      "merge_states": 3,
+      "profiles": 27,
+      "states": 4
+    }
+  },
+  "public": {
+    "exact_match": true,
+    "objective": {
+      "max_regret": 7,
+      "weighted_cost": 27
+    },
+    "policy_nodes": 8,
+    "policy_sha256": "77cde1499beae6fa8c363154a449af566556afce169981a893773172204c41fd",
+    "scenario_costs": [
+      6,
+      7,
+      7
+    ],
+    "solver_stats": {
+      "max_pareto": 3,
+      "merge_states": 80,
+      "profiles": 833,
+      "states": 123
+    }
+  }
+}

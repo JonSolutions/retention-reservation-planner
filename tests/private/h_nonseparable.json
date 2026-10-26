@@ -1,0 +1,240 @@
+{
+  "actions": [
+    [
+      {
+        "audit": null,
+        "fixed_cost": 0,
+        "id": "A00",
+        "memory": "F",
+        "next_reservation": "R01",
+        "plan": "P0"
+      },
+      {
+        "audit": null,
+        "fixed_cost": 1,
+        "id": "A01",
+        "memory": "M1",
+        "next_reservation": "R12",
+        "plan": "P1"
+      },
+      {
+        "audit": null,
+        "fixed_cost": 0,
+        "id": "A02",
+        "memory": "F",
+        "next_reservation": "R02",
+        "plan": "P2"
+      },
+      {
+        "audit": "Q1",
+        "fixed_cost": 3,
+        "id": "A03",
+        "memory": "M2",
+        "next_reservation": "R01",
+        "plan": "P1"
+      },
+      {
+        "audit": "Q0",
+        "fixed_cost": 2,
+        "id": "A04",
+        "memory": "M1",
+        "next_reservation": "R02",
+        "plan": "P0"
+      }
+    ],
+    [
+      {
+        "audit": null,
+        "fixed_cost": 0,
+        "id": "A10",
+        "memory": "F",
+        "next_reservation": "R01",
+        "plan": "P0"
+      },
+      {
+        "audit": null,
+        "fixed_cost": 1,
+        "id": "A11",
+        "memory": "M1",
+        "next_reservation": "R12",
+        "plan": "P1"
+      },
+      {
+        "audit": null,
+        "fixed_cost": 0,
+        "id": "A12",
+        "memory": "F",
+        "next_reservation": "R02",
+        "plan": "P2"
+      },
+      {
+        "audit": "Q1",
+        "fixed_cost": 3,
+        "id": "A13",
+        "memory": "M2",
+        "next_reservation": "R01",
+        "plan": "P1"
+      },
+      {
+        "audit": "Q0",
+        "fixed_cost": 2,
+        "id": "A14",
+        "memory": "M1",
+        "next_reservation": "R02",
+        "plan": "P0"
+      }
+    ]
+  ],
+  "audits": [
+    {
+      "id": "Q0",
+      "results": [
+        [
+          2,
+          0
+        ],
+        [
+          2,
+          1
+        ],
+        [
+          0,
+          1
+        ]
+      ]
+    },
+    {
+      "id": "Q1",
+      "results": [
+        [
+          0,
+          2
+        ],
+        [
+          1,
+          0
+        ],
+        [
+          1,
+          2
+        ]
+      ]
+    }
+  ],
+  "format_version": 1,
+  "horizon": 2,
+  "initial_audit_budget": 0,
+  "memory_codes": [
+    {
+      "forget": true,
+      "id": "F"
+    },
+    {
+      "bias": 1,
+      "due_coeff": 1,
+      "forget": false,
+      "id": "M1",
+      "memo_coeff": 2,
+      "modulus": 2,
+      "raw_coeff": 1
+    },
+    {
+      "bias": 2,
+      "due_coeff": 2,
+      "forget": false,
+      "id": "M2",
+      "memo_coeff": 1,
+      "modulus": 3,
+      "raw_coeff": 2
+    }
+  ],
+  "note": "root-level regret is not Bellman separable",
+  "plan_cost": [
+    [
+      [
+        10,
+        40,
+        40
+      ],
+      [
+        0,
+        40,
+        40
+      ]
+    ],
+    [
+      [
+        0,
+        5,
+        40
+      ],
+      [
+        10,
+        5,
+        40
+      ]
+    ]
+  ],
+  "plans": [
+    "P0",
+    "P1",
+    "P2"
+  ],
+  "playbook_limit": [
+    1,
+    1
+  ],
+  "raw": [
+    [
+      0,
+      0
+    ],
+    [
+      0,
+      0
+    ]
+  ],
+  "reservations": [
+    {
+      "allowed_plans": [
+        "P0",
+        "P1",
+        "P2"
+      ],
+      "id": "OPEN"
+    },
+    {
+      "allowed_plans": [
+        "P0",
+        "P1"
+      ],
+      "id": "R01"
+    },
+    {
+      "allowed_plans": [
+        "P1",
+        "P2"
+      ],
+      "id": "R12"
+    },
+    {
+      "allowed_plans": [
+        "P0",
+        "P2"
+      ],
+      "id": "R02"
+    }
+  ],
+  "scenarios": [
+    {
+      "id": "w0",
+      "reference_cost": 0,
+      "weight": 1
+    },
+    {
+      "id": "w1",
+      "reference_cost": 0,
+      "weight": 1
+    }
+  ]
+}
